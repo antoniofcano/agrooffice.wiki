@@ -7,6 +7,7 @@ AgroOffice es una implementación del ERP OpenSorce Odoo con el fin de cubrir la
 ## Cómo lo hace?
 
 Para llegar a una solución, se ha trabajado en tres líneas distintas.
-1. Configuración base de Odoo
-1. Creación de las funcionalidades específicas
-1. Documentación de los procedimientos
+- [[Configuración]] base de Odoo
+- Creación de las [[funcionalidades]] específicas
+- [[Documentación]] de los procedimientos
+
