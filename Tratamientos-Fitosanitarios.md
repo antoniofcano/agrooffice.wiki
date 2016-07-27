@@ -6,10 +6,16 @@ El primer paso va a ser registrar las Carencias en macro y micronutrientes, con 
 
 ## Tratamiento
 
-El Siguiente paso va a ser realizar la planificación de los tratamientos fitosanitarios y abonados. Estos van a estar relacionados con los resultados de una Analítica.
+Lo siguiente será realizar la planificación de los tratamientos fitosanitarios y abonados. Estos van a estar relacionados con los resultados de una Analítica.
 
-También vamos a crear un producto para realizar la aplicación de dicho tratamiento. Este producto será de abastecimiento Fabricación y tendrá asociado una LdM (Lista de Materiales) la cual corresponderá a las recomendaciones necesarias con el fin de corregir las carencias observadas.
+También vamos crearemos un producto para realizar la aplicación de dicho tratamiento y sus distintas variantes. Por ejemplo:
+* Tratamiento de Primavera
+  * Tratamiento Primavera Explotación 1: carencia 1, carencia 2
+  * Tratamiento Primavera Explotación 2: carencia 2, carencia 3
 
+Este producto será del _tipo _Almacenable, así como la _ruta de abastecimiento_ Obtener bajo pedido (Make to Order) y Fabricación.
+
+El producto tendrá asociado una LdM (Lista de Materiales) la cual corresponderá a las recomendaciones necesarias con el fin de corregir las carencias observadas.
 
 ## Aplicación
 
@@ -23,7 +29,6 @@ En el proceso de fabricación al consumir el producto consumimos los Número de 
 
 Para automatizar la creación de la tarea y los pedidos de compra vamos a usar el Pedido de Venta:
 * Asociada a la cuenta analítica donde imputar costes y crear la nueva tarea.
-* Productos fitosanitarios. Los distintos productos que se van a utilizar en el tratamiento. Estos han de estar configurados como Consumible, Obtener bajo pedido y Comprar.
 * Aplicación. La mano de obra o el servicio, producto configurado como Servicio, Obtener bajo pedido y Fabricar para que se genere la tarea de forma automática.
 
 ## Gestión de Proyecto
