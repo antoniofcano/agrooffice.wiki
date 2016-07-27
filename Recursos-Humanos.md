@@ -16,6 +16,10 @@ Para poder registrar los partes de Horas, debemos de conectar el empleado con un
 
 ## Conexión
 
-## Información adicional
+Aplicación Configuración, módulo Usuarios. Desde aquí se gestionan los distintos usuarios de la plataforma, así como sus datos de conexión, si está activo (puede acceder o no) y los permisos de acceso.
+
+En el caso que nos ocupa, deberemos de crear un usuario por cada empleado y en el caso de que no tengan porqué acceder a la aplicación será creado como usuario no activo.
 
 ## Nóminas
+
+**Sin definir**
