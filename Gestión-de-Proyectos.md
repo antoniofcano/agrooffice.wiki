@@ -1,5 +1,19 @@
 # Gestión de Proyectos
 
+Este va a ser uno de los bloques más importantes ya que es donde iremos registrando y clasificando los distintos trabajos que se realicen en la Explotación.
+
+## Explotaciones
+
+Es una descripción de las distintas explotaciones que conforman la empresa, ya sean en propiedad, arrendamientos o cualquier otro tipo de regimen.
+
+La explotación está descrita por:
+* Nombre
+* Propietario
+* Dos Almacenes: Uno para los productos fitosanitarios, otro para los productos recolectados.
+* Una lista de Parcelas. La parcela a su vez va a estar descrita por
+ * Datos: Catastrales, Registrales y SigPAC. 
+ * Además de una superficie, tipo de cultivo y número de plantas.
+
 ## Proyectos
 
 Las Campañas anuales serán tratadas como Proyecto. En la App Campo, el módulo Campaña. Para la creación de un proyecto vamos a seleccionar primero el Cliente y la Explotación a la que va a estar asociada.
