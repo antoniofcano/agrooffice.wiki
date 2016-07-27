@@ -19,16 +19,16 @@ Cuando se guarda el proyecto en el momento de su creación, de forma automática
 
 ## Tareas
 
+La Tarea del Proyecto corresponde a las labores que se llevan a cabo a lo largo de la campaña. Estas estarán identificadas por:
+* Un nombre
+* Una persona responsable.
+* Un supervisor.
+* El Tipo de Labor. Mantenimiento de suelos, poda, recolección, mantenimiento de infraestructura, recolección, cubierta vegetal, etc.
+* Una Descripción, un campo libre donde podremos ir anotando por ejemplo observaciones.
+* Resumen del trabajo, el parte de horas: Descripción, fecha, horas, empleado.
+* En la Hoja Información extra, podremos completar la fecha de inicio y fin de la labor.
+
+También podremos indicar el estado en el que se encuentra la Tarea, si está en: Desarrollo, Realizada o Cancelada.
+
 ## Contratos
 
-
-Gestión de Proyecto
-Proyecto padre la Finca ---------> Contrato asignado sin partes y tareas
-SubProyecto CampañaFinca (2013 trocha) ----> Contrato asignado
-Contrato debe de marcarlo por defecto a facturar por horas y con la tarifa pública.
-Tareas
-Crear las tareas por defecto: Poda, triturado de restos, desbrozado mecánico, desbrozado químico, desvareto, ...
-Etiquetar: año campaña, nombre finca, cliente, tarea
-Introducir Hojas de tiempo
-Finalizar tarea.
-No permite introducir más hojas de tiempo???
