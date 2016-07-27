@@ -13,6 +13,10 @@ En la hoja Otra Información, cuando a la aplicación demos acceso a más de una
 * Proyecto interno, solamente los empleados.
 * Privado, acceso para el Responsable, miembros del equipo y personas invitadas.
 
+Cuando se guarda el proyecto en el momento de su creación, de forma automática se crea una cuenta de *Contabilidad Analítica* que se refleja en el sistema como un *Contrato*. Esta característica nos va a permitir entre otras cosas:
+* Agrupar los gastos del proyecto y hacer un seguimiento sin necesidad de entrar en las profundidades del Plan General Contable.
+* Indicar si queremos que cada apunte en el Parte de Horas se pueda facturar, así como la tarifa a aplicar.
+
 ## Tareas
 
 ## Contratos
