@@ -20,6 +20,7 @@ Partiendo de un stock de aceitunas en el almacén 'Productor', haces entregas de
 Como cada "entrega" genera stock físico puedes generar una of donde transformas la aceituna en aceite según el rendimiento que te facilita la cooperativa. Es decir consumes el lote de aceituna y generas el del aceite.
 
 En 'Cooperativa' realizas órdenes de fabricación que transformen tus aceitunas en aceite, según la calidad especificada (seria en la orden donde adjuntas el ticket de báscula).
+
 1. El producto resultante de la OF se queda en tu almacén, y ha incrementado el valor de tu inventario, según la calidad del producto terminado.
 2. La OF no debe imputar coste, o quizás una provisión de coste (seria rizar el rizo¿?)
 
